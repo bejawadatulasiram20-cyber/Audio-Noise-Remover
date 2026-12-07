@@ -1,6 +1,11 @@
 # 🎧 Audio Noise Remover
 
 A web application that helps reduce unwanted background noise in audio recordings. Upload an audio file through the browser, process it with a Python Flask backend, and download the cleaned result as a WAV file.
+## 🌐 Live Demo
+
+Try the application here: [Audio Noise Remover – Live App](https://audio-noise-remover-tsqx.onrender.com)
+
+Upload an audio file, click **Upload & Process**, and download the cleaned WAV file.
 
 ## ✨ Features
 
